@@ -19,7 +19,6 @@ kotlin {
     js().browser()
     jvm()
     macosArm64()
-    macosX64()
     wasmJs().browser()
     watchosArm64()
     watchosDeviceArm64()
