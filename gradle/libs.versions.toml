@@ -7,8 +7,8 @@ android-target = "36"
 atomicfu = "0.33.0"
 jacoco = "0.8.16"
 jvm-toolchain = "17"
-kotlin = "2.4.21"
-ktor = "3.6.1"
+kotlin = "2.5.0"
+ktor = "3.6.2"
 
 [libraries]
 android-lint-api = { module = "com.android.tools.lint:lint-api", version.ref = "android-lint" }
@@ -31,5 +31,5 @@ atomicfu = { id = "org.jetbrains.kotlinx.atomicfu", version.ref = "atomicfu" }
 dokka = { id = "org.jetbrains.dokka", version = "2.3.0" }
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm" }
 kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
-kotlinter = { id = "org.jmailen.kotlinter", version = "5.7.0" }
+kotlinter = { id = "org.jmailen.kotlinter", version = "5.7.1" }
 maven-publish = { id = "com.vanniktech.maven.publish", version = "0.37.0" }
