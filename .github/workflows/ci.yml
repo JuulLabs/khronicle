@@ -12,7 +12,7 @@ jobs:
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: ./.github/actions/validate-lint-version
+      - uses: ./.github/actions/validate-android-lint-version
       - uses: actions/setup-java@v6
         with:
           distribution: 'temurin'

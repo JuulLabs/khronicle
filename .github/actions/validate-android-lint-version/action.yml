@@ -4,4 +4,4 @@ runs:
   using: composite
   steps:
     - shell: bash
-      run: python3 "$GITHUB_ACTION_PATH/validate-lint-version.py"
+      run: python3 "$GITHUB_ACTION_PATH/validate-android-lint-version.py"
