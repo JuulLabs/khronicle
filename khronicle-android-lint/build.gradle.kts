@@ -7,6 +7,10 @@ plugins {
     alias(libs.plugins.maven.publish)
 }
 
+kotlin {
+    jvmToolchain(libs.versions.jvm.toolchain.get().toInt())
+}
+
 dependencies {
     compileOnly(libs.android.lint.api)
 

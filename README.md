@@ -152,7 +152,23 @@ HttpClient {
 This will cause the [`HttpClient`]'s logs to be sent to installed Khronicle log dispatchers
 (that were installed via `Log.dispatcher.install`).
 
+## Development
+
+The JDK used to run Gradle is declared in [`.sdkmanrc`](.sdkmanrc). With [SDKMAN!] installed,
+install and activate it from the repository root:
+
+```shell
+sdk env install
+sdk env
+```
+
+> [!TIP]
+> To automatically activate the JDK when changing directories, run `sdk config` and set
+> `sdkman_auto_env=true`.
+
+If you do not use SDKMAN!, install the JDK specified in `.sdkmanrc` and configure Gradle to use it.
 
 [Ktor]: https://ktor.io/
+[SDKMAN!]: https://sdkman.io/
 [`HttpClient`]: https://api.ktor.io/ktor-client/ktor-client-core/io.ktor.client/-http-client/index.html
 [`Logger`]: https://api.ktor.io/ktor-utils/io.ktor.util.logging/-logger/index.html
