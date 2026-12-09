@@ -1,0 +1,7 @@
+name: Validate Android lint version
+description: Check that the Android lint library version matches the Android Gradle Plugin version.
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: python3 "$GITHUB_ACTION_PATH/validate-android-lint-version.py"
